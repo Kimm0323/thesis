@@ -121,8 +121,8 @@ require __DIR__ . '/../../includes/admin_header.php';
                             <td class="text-capitalize"><?= htmlspecialchars($shop['status'], ENT_QUOTES, 'UTF-8') ?></td>
                             <td class="text-capitalize"><?= htmlspecialchars($shop['verification_status'] ?? 'draft', ENT_QUOTES, 'UTF-8') ?></td>
                             <td><?= htmlspecialchars($shop['created_at'], ENT_QUOTES, 'UTF-8') ?></td>
-                            <td><a class="btn btn-sm btn-outline-primary" href="/admin/shops/<?= htmlspecialchars($shop['id'], ENT_QUOTES, 'UTF-8') ?>/review">Review</a></td>
-                        </tr>
+                            <?php $shopReviewUrl = url('/admin/shops/' . $shop['id'] . '/review'); ?>
+                            <td><a class="btn btn-sm btn-outline-primary" href="<?= htmlspecialchars($shopReviewUrl, ENT_QUOTES, 'UTF-8') ?>">Review</a></td>
                     <?php endforeach; ?>
                     </tbody>
                 </table>

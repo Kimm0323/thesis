@@ -166,7 +166,7 @@ require __DIR__ . '/../../includes/admin_header.php';
         <h1 class="h3 mb-1">Review Shop Application</h1>
         <p class="text-muted mb-0">Validate documents and approve verification.</p>
     </div>
-    <a class="btn btn-outline-secondary" href="/admin/shops/applications">Back to applications</a>
+    <a class="btn btn-outline-secondary" href="<?= htmlspecialchars(url('/admin/shops/applications'), ENT_QUOTES, 'UTF-8') ?>">Back to applications</a>
 </div>
 
 <?php if ($successMessage): ?>
